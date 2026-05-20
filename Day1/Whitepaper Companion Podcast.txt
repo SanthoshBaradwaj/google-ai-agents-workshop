@@ -1,0 +1,22 @@
+Whitepaper Companion Podcast:
+
+ToDO: https://www.kaggle.com/learn-guide/5-day-genai
+
+Historically AI =- passive
+Autonomous GOal oriented AI agent - execute actions to hit a GOal
+
+Agent Anatomy:
+
+3 parts
+
+Model - Tools - Orchestration Layer
+
+
+Model -  LLM 
+Specifc model - reasoning engine - managing context window
+Info from memory
+
+
+Tools - API, vector stores
+
+Orchestration layer from tool - 
